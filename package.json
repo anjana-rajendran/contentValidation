@@ -9,16 +9,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/anjana0894-qa/capstone_playwright.git"
+    "url": "https://github.com/anjana-rajendran/contentValidation.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/anjana0894-qa/capstone_playwright/issues"
+    "url": "https://github.com/anjana-rajendran/contentValidation.git/issues"
   },
-  "homepage": "https://github.com/anjana0894-qa/capstone_playwright#readme",
+  "homepage": "https://github.com/anjana-rajendran/contentValidation.git#readme",
   "devDependencies": {
     "@playwright/test": "^1.65.2",
     "@types/node": "^26.2.0"
