@@ -1,0 +1,26 @@
+{
+  "name": "capstone",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:content": "playwright test tests/content-validation/content-validation.spec.js --project=chrome --headed --workers=1",
+    "test:content:utils": "playwright test tests/content-validation/content-utils.spec.js --project=chrome --workers=1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anjana0894-qa/capstone_playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/anjana0894-qa/capstone_playwright/issues"
+  },
+  "homepage": "https://github.com/anjana0894-qa/capstone_playwright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.2.0"
+  }
+}

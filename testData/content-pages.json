@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Furniture Marketing",
+    "reference": {
+      "url": "https://advertising.amazon.com//solutions/industries/furniture-marketing"
+    },
+    "candidate": {
+      "url": "http://localhost:4502/content/amzn-ads/language-masters/en_us/glow-up-pages/furniture-marketing.html?wcmmode=disabled",
+      "authentication": {
+        "storageState": "playwright/.auth/aem-storage-state.json",
+        "loginUrlPatterns": [
+          "/libs/granite/core/content/login"
+        ],
+        "loginSelectors": [
+          "input[name='j_password']",
+          "input[type='password']"
+        ]
+      }
+    },
+    "extraction": {
+      "excludeSelectors": [
+        "header",
+        "footer"
+      ],
+      "videoIframePatterns": [
+        "youtube\\.com/embed",
+        "youtu\\.be",
+        "vimeo\\.com/video"
+      ]
+    },
+    "urlComparison": {
+      "ignoreQueryParams": [
+        "wcmmode"
+      ],
+      "stripExtensions": [
+        ".html"
+      ],
+      "expected": {
+        "stripTrailingSlash": true
+      },
+      "candidate": {
+        "pathMappings": [
+          {
+            "from": "/content/amzn-ads/language-masters/en_us/glow-up-pages",
+            "to": "creative-solutions/tools"
+          },
+          {
+            "from": "/content/amzn-ads/language-masters/en_us",
+            "to": ""
+          }
+        ],
+        "stripTrailingSlash": true
+      },
+      "stripTrailingSlash": true
+    },
+    "assetComparison": {
+      "expected": {
+        "identityPatterns": [
+          {
+            "pattern": "^/is/image/amazonads/([^/]+)$",
+            "replacement": "/$1"
+          }
+        ],
+        "stripTrailingSlash": true
+      },
+      "candidate": {
+        "identityPatterns": [
+          {
+            "pattern": "^/content/dam/.*/([^/]+)\\.(png|jpe?g|gif|webp|svg)$",
+            "replacement": "/$1"
+          }
+        ],
+        "stripTrailingSlash": true
+      },
+      "pairedOrigins": [
+        "https://assets.ads.amazon.com"
+      ],
+      "ignoreQueryParams": [
+        "scl",
+        "fmt"
+      ],
+      "stripTrailingSlash": true
+    },
+    "lazyLoad": {
+      "maxScrolls": 80,
+      "scrollFraction": 0.8,
+      "minimumScroll": 300,
+      "waitAfterScrollMs": 180,
+      "stableBottomChecks": 3,
+      "finalWaitMs": 350
+    },
+    "timeouts": {
+      "test": 120000,
+      "navigation": 60000,
+      "networkIdle": 20000
+    }
+  }
+]
