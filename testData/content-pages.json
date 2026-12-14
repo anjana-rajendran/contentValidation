@@ -2,10 +2,10 @@
   {
     "name": "Furniture Marketing",
     "reference": {
-      "url": "https://advertising.amazon.com//solutions/industries/furniture-marketing"
+      "url": ""
     },
     "candidate": {
-      "url": "http://localhost:4502/content/amzn-ads/language-masters/en_us/glow-up-pages/furniture-marketing.html?wcmmode=disabled",
+      "url": "",
       "authentication": {
         "storageState": "playwright/.auth/aem-storage-state.json",
         "loginUrlPatterns": [
